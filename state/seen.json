@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "seeded": true,
+  "last_full_check": null,
+  "seen": {
+    "epic-deal:611482b8586142cda48a0786eb8a127c:dc3a03c1ce5d467bb5db4693be7dbef8:60:2027-01-07T16:00:00Z": {
+      "title": "Dead by Daylight",
+      "source": "epic",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "epic-deal:c4763f236d08423eb47b4c3008779c84:a7364ebfa54147f1b90f78a81c8093f7:70:2027-01-07T16:00:00Z": {
+      "title": "Alan Wake 2",
+      "source": "epic",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "epic-deal:e7f4ac33ff3d4ce4b243075f0b5dba84:e6a2f923552f4d82b323ea2e03a261e1:60:2027-01-07T16:00:00Z": {
+      "title": "EA SPORTS FC\u2122 27",
+      "source": "epic",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "epic:d5241c76f178492ea1540fce45616757:b147a2be906141109b85a94b5a8d54e0:2026-12-25T16:00:00Z:2026-12-26T16:00:00Z": {
+      "title": "DEATHLOOP",
+      "source": "epic",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "psn:UP0006-PPSA02342_00-ITTAKESTWORETAIL:80": {
+      "title": "It Takes Two PS4\u2122 & PS5\u2122",
+      "source": "ps_store",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "psn:UP0006-PPSA19534_00-SANTIAGOSTANDARD:75": {
+      "title": "Battlefield\u2122 6",
+      "source": "ps_store",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "psn:UP6312-PPSA17525_00-0219247498273183:75": {
+      "title": "Gears of War: Reloaded",
+      "source": "ps_store",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "psplus:2026-12": {
+      "title": "PlayStation Plus Essential \u2014 December 2026",
+      "source": "psplus",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-deal:1091500:1799085600": {
+      "title": "Cyberpunk 2077",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-deal:1174180:1799085600": {
+      "title": "Red Dead Redemption 2",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-deal:252490:1799085600": {
+      "title": "Rust",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-deal:3240220:1799085600": {
+      "title": "Grand Theft Auto V Enhanced",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-deal:3764200:1799085600": {
+      "title": "Resident Evil Requiem",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-playtest:1540720": {
+      "title": "Forgery Craft",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-playtest:3276190": {
+      "title": "The War of the Worlds: Siberia",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-playtest:3470140": {
+      "title": "METAMORPHOSIS",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "steam-playtest:3910680": {
+      "title": "INARI: The Seven Daughters",
+      "source": "steam",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "xbox-deal:9NB8Z7TGS7LB:60:2027-01-07T09:59:59Z": {
+      "title": "NBA 2K27 Standard Edition",
+      "source": "xbox",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "xbox-deal:9NJ6F163VF8C:60:2027-01-07T09:59:59Z": {
+      "title": "EA SPORTS\u2122 Madden NFL 27",
+      "source": "xbox",
+      "seen_at": "2026-12-25T18:26:22Z"
+    },
+    "xbox-deal:9NNFX161JGRJ:60:2027-01-07T09:59:59Z": {
+      "title": "EA SPORTS FC\u2122 27 Standard Edition XBOX One & XBOX Series X|S",
+      "source": "xbox",
+      "seen_at": "2026-12-25T18:26:22Z"
+    }
+  },
+  "messages": {},
+  "boards": {}
+}
