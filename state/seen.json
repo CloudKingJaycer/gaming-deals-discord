@@ -1,7 +1,7 @@
 {
   "version": 1,
   "seeded": true,
-  "last_full_check": "2027-01-02T07:15:21Z",
+  "last_full_check": "2027-01-02T13:03:27Z",
   "seen": {
     "epic-deal:611482b8586142cda48a0786eb8a127c:dc3a03c1ce5d467bb5db4693be7dbef8:60:2027-01-07T16:00:00Z": {
       "title": "Dead by Daylight",
@@ -240,7 +240,7 @@
           "review_count": null,
           "review_label": null,
           "percent_positive": null,
-          "popularity": 30
+          "popularity": 29
         },
         {
           "key": "psn:UP0006-PPSA02342_00-ITTAKESTWORETAIL:80",
@@ -280,7 +280,7 @@
           "review_count": null,
           "review_label": null,
           "percent_positive": null,
-          "popularity": 63
+          "popularity": 62
         },
         {
           "key": "epic-deal:e7f4ac33ff3d4ce4b243075f0b5dba84:e6a2f923552f4d82b323ea2e03a261e1:60:2027-01-07T16:00:00Z",
@@ -417,10 +417,10 @@
           "url": "https://store.steampowered.com/app/1091500",
           "blurb": "Steam deal.",
           "original_price_cents": 5999,
-          "review_count": 411980,
+          "review_count": 412017,
           "review_label": "Very Positive",
           "percent_positive": 89,
-          "popularity": 12
+          "popularity": 13
         },
         {
           "key": "steam-deal:1174180:1799085600",
@@ -437,10 +437,10 @@
           "url": "https://store.steampowered.com/app/1174180",
           "blurb": "Steam deal.",
           "original_price_cents": 5999,
-          "review_count": 335192,
+          "review_count": 335249,
           "review_label": "Very Positive",
           "percent_positive": 92,
-          "popularity": 18
+          "popularity": 16
         },
         {
           "key": "steam-deal:252490:1799085600",
@@ -457,10 +457,10 @@
           "url": "https://store.steampowered.com/app/252490",
           "blurb": "Steam deal.",
           "original_price_cents": 3999,
-          "review_count": 538673,
+          "review_count": 538687,
           "review_label": "Very Positive",
           "percent_positive": 86,
-          "popularity": 20
+          "popularity": 19
         },
         {
           "key": "steam-deal:3240220:1799085600",
@@ -477,30 +477,30 @@
           "url": "https://store.steampowered.com/app/3240220",
           "blurb": "Steam deal.",
           "original_price_cents": 2999,
-          "review_count": 89393,
+          "review_count": 89409,
           "review_label": "Very Positive",
           "percent_positive": 82,
-          "popularity": 27
+          "popularity": 21
         },
         {
-          "key": "steam-deal:3764200:1799085600",
-          "external_id": "3764200",
-          "title": "Resident Evil Requiem",
+          "key": "steam-deal:1771300:1799085600",
+          "external_id": "1771300",
+          "title": "Kingdom Come: Deliverance II",
           "platform": "Steam",
           "source": "steam",
           "kind": "deal",
-          "price": "$39.89",
-          "original_price": "$69.99",
-          "discount_percent": 43,
+          "price": "$17.99",
+          "original_price": "$59.99",
+          "discount_percent": 70,
           "ends_at": "2027-01-04T18:00:00Z",
           "ends_label": null,
-          "url": "https://store.steampowered.com/app/3764200",
+          "url": "https://store.steampowered.com/app/1771300",
           "blurb": "Steam deal.",
-          "original_price_cents": 6999,
-          "review_count": 60239,
-          "review_label": "Overwhelmingly Positive",
-          "percent_positive": 96,
-          "popularity": 28
+          "original_price_cents": 5999,
+          "review_count": 70959,
+          "review_label": "Very Positive",
+          "percent_positive": 92,
+          "popularity": 23
         }
       ],
       "paid_layout": 2
